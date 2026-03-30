@@ -1,0 +1,229 @@
+Folder PATH listing for volume OS
+Volume serial number is 901E-D587
+C:.
+¦   .classpath
+¦   .project
+¦   pom.xml
+¦   structure.txt
+¦   
++---.settings
+¦       org.eclipse.jdt.core.prefs
+¦       org.eclipse.m2e.core.prefs
+¦       
++---assets
+¦       week2-basicauth.png
+¦       week2-oAuth2.png
+¦       week2-requestChaining.png
+¦       week2-responseValidation.png
+¦       
++---src
+¦   +---main
+¦   ¦   +---java
+¦   ¦   +---resources
+¦   +---test
+¦       +---java
+¦       ¦   +---com
+¦       ¦       +---capgemini
+¦       ¦           +---apitesting
+¦       ¦               +---week2
+¦       ¦                   +---auth
+¦       ¦                   ¦       BasicAuth.java
+¦       ¦                   ¦       bearer.java
+¦       ¦                   ¦       GetDigestAuth.java
+¦       ¦                   ¦       GetDigestAuthFull.java
+¦       ¦                   ¦       GetDigestAuthWithAlgorithm.java
+¦       ¦                   ¦       GetHiddenBasicAuth.java
+¦       ¦                   ¦       
+¦       ¦                   +---chaining
+¦       ¦                   ¦       APIChainingForNinzaHRM.java
+¦       ¦                   ¦       CreateProject_Data.json
+¦       ¦                   ¦       DeleteProjectDetails.java
+¦       ¦                   ¦       GetProjectDetails.java
+¦       ¦                   ¦       UpdateProjectDetails.java
+¦       ¦                   ¦       
+¦       ¦                   +---get
+¦       ¦                   ¦       DeleteActivityByID.java
+¦       ¦                   ¦       DeleteAuthorByID.java
+¦       ¦                   ¦       DeleteBookByID.java
+¦       ¦                   ¦       DeleteCoverPhotoByID.java
+¦       ¦                   ¦       GetActivity.java
+¦       ¦                   ¦       GetActivityByID.java
+¦       ¦                   ¦       GetAllAuthors.java
+¦       ¦                   ¦       GetAllBooks.java
+¦       ¦                   ¦       GetAllCoverPhotos.java
+¦       ¦                   ¦       GetAllUsers.java
+¦       ¦                   ¦       GetAuthorByID.java
+¦       ¦                   ¦       GetAuthorsByBookID.java
+¦       ¦                   ¦       GetBookByID.java
+¦       ¦                   ¦       GetCoverPhotoByID.java
+¦       ¦                   ¦       GetCoverPhotosByBookID.java
+¦       ¦                   ¦       GetUserByID.java
+¦       ¦                   ¦       PayLoad.java
+¦       ¦                   ¦       RequestBody_AsHashMap.java
+¦       ¦                   ¦       RequestBody_FromAMethod.java
+¦       ¦                   ¦       
+¦       ¦                   +---post
+¦       ¦                   ¦       Activity.java
+¦       ¦                   ¦       Author.java
+¦       ¦                   ¦       Book.java
+¦       ¦                   ¦       CoverPhoto.java
+¦       ¦                   ¦       PostAnActivity.java
+¦       ¦                   ¦       PostAuthor.java
+¦       ¦                   ¦       PostBook.java
+¦       ¦                   ¦       PostCoverPhoto.java
+¦       ¦                   ¦       PostUser.java
+¦       ¦                   ¦       PutActivityById.java
+¦       ¦                   ¦       PutAuthorByID.java
+¦       ¦                   ¦       PutBookByID.java
+¦       ¦                   ¦       PutCoverPhotoByID.java
+¦       ¦                   ¦       PutUserByID.java
+¦       ¦                   ¦       User.java
+¦       ¦                   ¦       
+¦       ¦                   +---responsevalidation
+¦       ¦                           DeleteProject.java
+¦       ¦                           getProject.java
+¦       ¦                           GitHubRepoCRUD.java
+¦       ¦                           PostProject.java
+¦       ¦                           UpdateProject.java
+¦       ¦                           
+¦       +---resources
+¦               data.json
+¦               
++---target
+¦   +---classes
+¦   ¦   +---META-INF
+¦   ¦       ¦   MANIFEST.MF
+¦   ¦       ¦   
+¦   ¦       +---maven
+¦   ¦           +---com.capgemini.apitesting
+¦   ¦               +---week2-requests-auth
+¦   ¦                       pom.properties
+¦   ¦                       pom.xml
+¦   ¦                       
+¦   +---generated-sources
+¦   ¦   +---annotations
+¦   +---generated-test-sources
+¦   ¦   +---test-annotations
+¦   +---maven-status
+¦   ¦   +---maven-compiler-plugin
+¦   ¦       +---compile
+¦   ¦       ¦   +---default-compile
+¦   ¦       ¦           inputFiles.lst
+¦   ¦       ¦           
+¦   ¦       +---testCompile
+¦   ¦           +---default-testCompile
+¦   ¦                   createdFiles.lst
+¦   ¦                   inputFiles.lst
+¦   ¦                   
+¦   +---test-classes
+¦       ¦   data.json
+¦       ¦   
+¦       +---com
+¦           +---capgemini
+¦               +---apitesting
+¦                   +---week2
+¦                       +---auth
+¦                       ¦       BasicAuth.class
+¦                       ¦       bearer.class
+¦                       ¦       GetDigestAuth.class
+¦                       ¦       GetDigestAuthFull.class
+¦                       ¦       GetDigestAuthWithAlgorithm.class
+¦                       ¦       GetHiddenBasicAuth.class
+¦                       ¦       
+¦                       +---chaining
+¦                       ¦       APIChainingForNinzaHRM.class
+¦                       ¦       CreateProject_Data.json
+¦                       ¦       DeleteProjectDetails.class
+¦                       ¦       GetProjectDetails.class
+¦                       ¦       UpdateProjectDetails.class
+¦                       ¦       
+¦                       +---get
+¦                       ¦       DeleteActivityByID.class
+¦                       ¦       DeleteAuthorByID.class
+¦                       ¦       DeleteBookByID.class
+¦                       ¦       DeleteCoverPhotoByID.class
+¦                       ¦       GetActivity.class
+¦                       ¦       GetActivityByID.class
+¦                       ¦       GetAllAuthors.class
+¦                       ¦       GetAllBooks.class
+¦                       ¦       GetAllCoverPhotos.class
+¦                       ¦       GetAllUsers.class
+¦                       ¦       GetAuthorByID.class
+¦                       ¦       GetAuthorsByBookID.class
+¦                       ¦       GetBookByID.class
+¦                       ¦       GetCoverPhotoByID.class
+¦                       ¦       GetCoverPhotosByBookID.class
+¦                       ¦       GetUserByID.class
+¦                       ¦       PayLoad.class
+¦                       ¦       RequestBody_AsHashMap.class
+¦                       ¦       RequestBody_FromAMethod.class
+¦                       ¦       
+¦                       +---post
+¦                       ¦       Activity.class
+¦                       ¦       Author.class
+¦                       ¦       Book.class
+¦                       ¦       CoverPhoto.class
+¦                       ¦       PostAnActivity.class
+¦                       ¦       PostAuthor.class
+¦                       ¦       PostBook.class
+¦                       ¦       PostCoverPhoto.class
+¦                       ¦       PostUser.class
+¦                       ¦       PutActivityById.class
+¦                       ¦       PutAuthorByID.class
+¦                       ¦       PutBookByID.class
+¦                       ¦       PutCoverPhotoByID.class
+¦                       ¦       PutUserByID.class
+¦                       ¦       User.class
+¦                       ¦       
+¦                       +---responsevalidation
+¦                               DeleteProject.class
+¦                               getProject.class
+¦                               GitHubRepoCRUD.class
+¦                               PostProject.class
+¦                               UpdateProject.class
+¦                               
++---test-output
+    ¦   bullet_point.png
+    ¦   collapseall.gif
+    ¦   emailable-report.html
+    ¦   failed.png
+    ¦   index.html
+    ¦   jquery-3.6.0.min.js
+    ¦   navigator-bullet.png
+    ¦   passed.png
+    ¦   skipped.png
+    ¦   testng-failed.xml
+    ¦   testng-reports.css
+    ¦   testng-reports.js
+    ¦   testng-reports1.css
+    ¦   testng-reports2.js
+    ¦   testng-results.xml
+    ¦   testng.css
+    ¦   
+    +---Default suite
+    ¦       Default test.html
+    ¦       Default test.xml
+    ¦       testng-failed.xml
+    ¦       
+    +---junitreports
+    ¦       TEST-com.capgemini.apitesting.week2.auth.BasicAuth.xml
+    ¦       TEST-com.capgemini.apitesting.week2.auth.bearer.xml
+    ¦       TEST-com.capgemini.apitesting.week2.chaining.APIChainingForNinzaHRM.xml
+    ¦       TEST-com.capgemini.apitesting.week2.responsevalidation.GitHubRepoCRUD.xml
+    ¦       
+    +---old
+        ¦   index.html
+        ¦   
+        +---Default suite
+                classes.html
+                Default test.properties
+                groups.html
+                index.html
+                main.html
+                methods-alphabetical.html
+                methods-not-run.html
+                methods.html
+                reporter-output.html
+                testng.xml.html
+                toc.html
+                
