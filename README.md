@@ -45,4 +45,4 @@ mvn clean test
 ![Week 2 Request Chaining](assets/week2-requestChaining.png)
 
 ### 🔹 Response Validation
-![Week 2 Response Validation](assets/week2-responseValidation.png)
+![Week 2 Response Validation](assets/week2-responseValidation.png)"# week2-authentication-chaining" 
